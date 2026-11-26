@@ -24,7 +24,6 @@ I enjoy working across the stack — from **Data Structures & Algorithms and bac
 * 🌐 Building **Full-Stack applications**
 * 🧠 **250+ LeetCode problems solved**
 * 🏆 **CodeChef 3★**
-* 🐣 **Codeforces Pupil**
 * 🔨 Learning by building real-world projects
 * 💼 Open to **AI/ML & Software Engineering internships**
 
