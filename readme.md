@@ -22,7 +22,7 @@ I enjoy working across the stack — from **Data Structures & Algorithms and bac
 * 💻 Strong focus on **Python, Java & DSA**
 * 🤖 Exploring **AI, ML, Generative AI, LLMs, RAG & AI Agents**
 * 🌐 Building **Full-Stack applications**
-* 🧠 **250+ LeetCode problems solved**
+* 🧠 **300+ LeetCode problems solved**
 * 🏆 **CodeChef 3★**
 * 🔨 Learning by building real-world projects
 * 💼 Open to **AI/ML & Software Engineering internships**
@@ -114,9 +114,8 @@ I regularly practice Data Structures & Algorithms to improve my problem-solving 
 
 | Platform         | Progress          |
 | ---------------- | ----------------- |
-| 💻 LeetCode      | **250+ Problems** |
+| 💻 LeetCode      | **300+ Problems** |
 | 🏆 CodeChef      | **3★**            |
-| 🐣 Codeforces    | **Pupil**         |
 | 🔥 GeeksforGeeks | Regular Practice  |
 | 🧩 HackerRank    | Regular Practice  |
 
